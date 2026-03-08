@@ -9,3 +9,7 @@ __pycache__/
 *.pyd
 *.db
 
+dados/chroma_db_hf/
+
+notebooks/dados/chroma_db/
+notebooks/resultados/
